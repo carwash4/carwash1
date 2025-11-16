@@ -1,0 +1,9 @@
+{
+  "name": "Lamaa — Admin",
+  "short_name": "Lamaa Admin",
+  "start_url": "admin.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6f7ff",
+  "theme_color": "#00aaff"
+}
